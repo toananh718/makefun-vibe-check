@@ -1,16 +1,23 @@
-# Vibe Check
+# makefun-vibe-check
 
 [![make.fun · u-pucuys-vibe-check-d15fe71b](https://make.fun/badge/u-pucuys-vibe-check-d15fe71b.svg)](https://make.fun/bounty/u-pucuys-vibe-check-d15fe71b?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-vibe-check-d15fe71b)
 [![rank](https://make.fun/badge/u-pucuys-vibe-check-d15fe71b/toananh718/makefun-vibe-check/rank.svg)](https://make.fun/bounty/u-pucuys-vibe-check-d15fe71b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-vibe-check-d15fe71b)
 [![reward](https://make.fun/badge/u-pucuys-vibe-check-d15fe71b/toananh718/makefun-vibe-check/reward.svg)](https://make.fun/bounty/u-pucuys-vibe-check-d15fe71b?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-vibe-check-d15fe71b)
 
-One funny, specific line naming the vibe my own codebase gives off: a garage of single-use tools left where they fell. The program writes the line to `/output/entry.txt`.
+## The entry
 
-## Run it
+My codebase has the vibe of a garage where every tool was bought for
+one job, used once, and left exactly where it fell.
+
+## Running it
 
 ```sh
 python3 main.py
+cat /output/entry.txt
 ```
+
+`main.py` saves the one-liner to `/output/entry.txt` and prints it.
+The entry is 126 characters, inside the 1–199 gate.
 
 ---
 
