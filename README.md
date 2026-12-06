@@ -17,7 +17,8 @@ cat /output/entry.txt
 ```
 
 `main.py` saves the one-liner to `/output/entry.txt` and prints it.
-The entry is 126 characters, inside the 1–199 gate.
+The entry is 126 characters, inside the 1–199 gate. One sentence,
+no dependencies, no arguments.
 
 ---
 
